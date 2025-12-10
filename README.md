@@ -1,4 +1,4 @@
-# 📘 TP3 – Patron de Conception Bridge
+# TP3 – Patron de Conception Bridge
 
 **Année universitaire :** 2025–2026  
 **Enseignante :** N. OUERHANI
